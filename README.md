@@ -8,7 +8,7 @@
 
 ```
 Round 2/
-├── LICENSE                 # 原創內容的 MITNC-1.0 許可
+├── LICENSE                 # 原創內容的 MITNC-1.1 許可
 ├── LICENSE-TESSDATA        # Tesseract traineddata 的 Apache-2.0 許可
 ├── frontend/
 │   └── index.html          # 前端 SPA 應用（5個完整頁面）
@@ -186,6 +186,6 @@ python -m http.server 3000 --directory frontend
 
 ## 許可
 
-本倉庫原創程式、文件與規則庫採用 **MIT + NO CLAUDE License（MITNC-1.0）**，見 [LICENSE](LICENSE)。
+本倉庫原創程式、文件與規則庫採用 **MIT + No Capture License（MITNC-1.1）**，見 [LICENSE](LICENSE)。此前按 MITNC-1.0 發布的副本仍按 MITNC-1.0 使用。
 
 第三方材料不在上述授權範圍內：npm 依賴沿用各自許可；`server/eng.traineddata` 與 `server/chi_tra.traineddata` 沿用 Apache License 2.0，見 [LICENSE-TESSDATA](LICENSE-TESSDATA)；前端 CDN 函式庫沿用其自身許可。
